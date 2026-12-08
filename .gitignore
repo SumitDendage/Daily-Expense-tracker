@@ -1,0 +1,21 @@
+# Build output
+target/
+out/
+build/
+dist/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+nbproject/private/
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files written during atomic saves
+*.tmp

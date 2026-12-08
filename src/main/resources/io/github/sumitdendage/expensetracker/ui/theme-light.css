@@ -1,0 +1,46 @@
+/* Light theme: colour variables used by app.css, plus the base colours JavaFX's own controls derive from. */
+.root {
+    -fx-base: #FFFFFF;
+    -fx-background: #F4F6FB;
+    -fx-control-inner-background: #FFFFFF;
+    -fx-accent: #4F46E5;
+    -fx-focus-color: #6366F1;
+    -fx-faint-focus-color: #6366F122;
+
+    -c-bg: #F4F6FB;
+    -c-surface: #FFFFFF;
+    -c-surface-2: #F8FAFC;
+    -c-hover: #F1F5F9;
+    -c-border: #E6E9F0;
+    -c-border-strong: #CBD5E1;
+    -c-text: #0F172A;
+    -c-text-2: #334155;
+    -c-muted: #64748B;
+    -c-faint: #94A3B8;
+    -c-primary: #4F46E5;
+    -c-primary-soft: #EEF2FF;
+    -c-button: #4F46E5;
+    -c-button-hover: #4338CA;
+    -c-success: #059669;
+    -c-success-soft: #ECFDF5;
+    -c-danger: #DC2626;
+    -c-danger-soft: #FEF2F2;
+    -c-warning: #D97706;
+    -c-warning-soft: #FFFBEB;
+    -c-track: #EEF1F6;
+    -c-grid: #E9EDF3;
+    -c-bar-in: #10B981;
+    -c-bar-out: #F43F5E;
+    -c-area-top: rgba(79, 70, 229, 0.28);
+    -c-area-bottom: rgba(79, 70, 229, 0.0);
+    -c-toast: #0F172A;
+    -c-toast-text: #F8FAFC;
+}
+
+.card, .bank-card, .add-card {
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.06), 22, 0, 0, 6);
+}
+
+.segmented .toggle-button:selected {
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.12), 6, 0, 0, 1);
+}

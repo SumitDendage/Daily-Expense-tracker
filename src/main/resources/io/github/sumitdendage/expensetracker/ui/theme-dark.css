@@ -1,0 +1,47 @@
+/* Dark theme: colour variables used by app.css, plus the base colours JavaFX's own controls derive from. */
+.root {
+    -fx-base: #1E293B;
+    -fx-background: #0B1120;
+    -fx-control-inner-background: #111827;
+    -fx-control-inner-background-alt: #131C2E;
+    -fx-accent: #6366F1;
+    -fx-focus-color: #818CF8;
+    -fx-faint-focus-color: #818CF822;
+
+    -c-bg: #0B1120;
+    -c-surface: #111827;
+    -c-surface-2: #0F172A;
+    -c-hover: #1B2435;
+    -c-border: #1F2A3D;
+    -c-border-strong: #334155;
+    -c-text: #F1F5F9;
+    -c-text-2: #CBD5E1;
+    -c-muted: #94A3B8;
+    -c-faint: #64748B;
+    -c-primary: #A5B4FC;
+    -c-primary-soft: rgba(129, 140, 248, 0.16);
+    -c-button: #6366F1;
+    -c-button-hover: #818CF8;
+    -c-success: #34D399;
+    -c-success-soft: rgba(52, 211, 153, 0.14);
+    -c-danger: #F87171;
+    -c-danger-soft: rgba(248, 113, 113, 0.14);
+    -c-warning: #FBBF24;
+    -c-warning-soft: rgba(251, 191, 36, 0.14);
+    -c-track: #1E293B;
+    -c-grid: #1E293B;
+    -c-bar-in: #34D399;
+    -c-bar-out: #FB7185;
+    -c-area-top: rgba(129, 140, 248, 0.35);
+    -c-area-bottom: rgba(129, 140, 248, 0.0);
+    -c-toast: #F8FAFC;
+    -c-toast-text: #0F172A;
+}
+
+.card, .bank-card, .add-card {
+    -fx-effect: null;
+}
+
+.segmented .toggle-button:selected {
+    -fx-effect: null;
+}
