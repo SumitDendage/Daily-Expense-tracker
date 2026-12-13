@@ -4,6 +4,8 @@ A desktop app for tracking money in and out across several accounts. Record date
 
 ![Java](https://img.shields.io/badge/Java-8+-ED8B00?logo=openjdk&logoColor=white)
 ![JavaFX](https://img.shields.io/badge/JavaFX-FXML-1E88E5)
+[![CI](https://github.com/SumitDendage/Daily-Expense-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/SumitDendage/Daily-Expense-tracker/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ## Features
 
